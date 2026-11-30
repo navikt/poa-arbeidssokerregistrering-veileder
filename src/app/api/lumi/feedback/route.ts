@@ -1,3 +1,4 @@
+import { logger } from '@navikt/next-logger';
 import { getToken, requestAzureOboToken, validateAzureToken } from '@navikt/oasis';
 
 export async function POST(request: Request) {
@@ -5,7 +6,7 @@ export async function POST(request: Request) {
     const audience = process.env.LUMI_AUDIENCE;
     const feedbackPath = process.env.LUMI_FEEDBACK_PATH;
     if (!host || !audience || !feedbackPath) {
-        console.error('Lumi-konfigurasjon mangler');
+        logger.error('Lumi: konfigurasjon mangler');
         return new Response(null, { status: 500 });
     }
 
@@ -21,7 +22,7 @@ export async function POST(request: Request) {
 
     const obo = await requestAzureOboToken(token, audience);
     if (!obo.ok) {
-        console.error('Tokenveksling feilet:', obo.error.message);
+        logger.error('Lumi: Tokenveksling feilet');
         return new Response(null, { status: 500 });
     }
 
@@ -43,15 +44,17 @@ export async function POST(request: Request) {
         });
         if (!response.ok) {
             errorText = await response.text();
+        } else {
+            logger.info('Lumi: svar sendt inn');
         }
     } catch (error) {
         const timedOut = error instanceof Error && error.name === 'TimeoutError';
-        console.error('Lumi API svarte ikke:', error);
+        logger.error('Lumi: API svarte ikke:', error);
         return new Response(null, { status: timedOut ? 504 : 502 });
     }
 
     if (!response.ok) {
-        console.error(`Lumi API svarte med ${response.status}: ${errorText}`);
+        logger.error(`Lumi: API svarte med ${response.status}: ${errorText}`);
     }
 
     const headers = new Headers();
