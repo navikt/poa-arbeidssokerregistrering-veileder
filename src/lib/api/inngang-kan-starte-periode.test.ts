@@ -209,7 +209,7 @@ describe('kanStartePeriode', () => {
             ok: false,
             error: new Error('Tilgang mangler'),
             status: 403,
-            backendError: { kind: 'ukjent', rawBody: { message: 'NAV-ansatt har ikke LESE-tilgang til sluttbruker' } },
+            backendError: { kind: 'ukjent', rawBody: { message: 'Nav-ansatt har ikke LESE-tilgang til sluttbruker' } },
         });
 
         const kanStartePeriode = await importKanStartePeriode();

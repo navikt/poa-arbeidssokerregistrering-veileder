@@ -261,7 +261,7 @@ describe('authenticatedFetch', () => {
         it('skal returnere status 403', async () => {
             mockGetOboToken.mockResolvedValue({ ok: true, token: 'obo-token' });
             vi.mocked(fetch).mockResolvedValue(
-                new Response(JSON.stringify({ message: 'NAV-ansatt har ikke LESE-tilgang til sluttbruker' }), {
+                new Response(JSON.stringify({ message: 'Nav-ansatt har ikke LESE-tilgang til sluttbruker' }), {
                     status: 403,
                     statusText: 'Forbidden',
                     headers: { 'Content-Type': 'application/json' },
@@ -285,7 +285,7 @@ describe('authenticatedFetch', () => {
         it('skal returnere en generisk feilmelding — ikke lekke sensitiv info fra backend', async () => {
             mockGetOboToken.mockResolvedValue({ ok: true, token: 'obo-token' });
             vi.mocked(fetch).mockResolvedValue(
-                new Response(JSON.stringify({ message: 'NAV-ansatt har ikke LESE-tilgang til sluttbruker' }), {
+                new Response(JSON.stringify({ message: 'Nav-ansatt har ikke LESE-tilgang til sluttbruker' }), {
                     status: 403,
                     statusText: 'Forbidden',
                     headers: { 'Content-Type': 'application/json' },
@@ -410,7 +410,7 @@ describe('authenticatedFetch', () => {
         it('skal logge strukturert tilgang_nektet-event for Grafana', async () => {
             mockGetOboToken.mockResolvedValue({ ok: true, token: 'obo-token' });
             vi.mocked(fetch).mockResolvedValue(
-                new Response(JSON.stringify({ message: 'NAV-ansatt har ikke LESE-tilgang til sluttbruker' }), {
+                new Response(JSON.stringify({ message: 'Nav-ansatt har ikke LESE-tilgang til sluttbruker' }), {
                     status: 403,
                     statusText: 'Forbidden',
                     headers: { 'Content-Type': 'application/json' },

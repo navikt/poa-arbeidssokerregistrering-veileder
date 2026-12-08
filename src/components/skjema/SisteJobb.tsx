@@ -126,8 +126,8 @@ function SisteJobb({ registrering, setRegistrering, doValidate }: SisteJobbProps
             <ReadMore header='Hva bruker vi informasjonen om siste stilling til?'>
                 <div style={{ maxWidth: '34rem' }}>
                     Vi bruker opplysningene til å lage offentlig statistikk om arbeidsmarkedet. Hvis opplysningene er
-                    feil, kan du endre dem. Da får NAV riktigere statistikk. Vær oppmerksom på at opplysningene er
-                    hentet fra Arbeidsgiver- og arbeidstakerregisteret (Aa-registeret). Endrer du opplysninger hos NAV,
+                    feil, kan du endre dem. Da får Nav riktigere statistikk. Vær oppmerksom på at opplysningene er
+                    hentet fra Arbeidsgiver- og arbeidstakerregisteret (Aa-registeret). Endrer du opplysninger hos Nav,
                     blir de bare lagret hos oss. I Aa-registeret er det kun arbeidsgivere som kan endre.
                 </div>
             </ReadMore>

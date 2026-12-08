@@ -26,10 +26,10 @@ export default function SlettArbeidssoekerperiodePage() {
                     <Box marginBlock='space-16' asChild>
                         <List data-aksel-migrated-v8 as='ul'>
                             <ListItem>
-                                personen mottar pengestøtte fra NAV som krever at du er registrert som arbeidssøker
+                                personen mottar pengestøtte fra Nav som krever at du er registrert som arbeidssøker
                             </ListItem>
                             <ListItem>
-                                personen mottar tjenester fra NAV som krever at du er registrert som arbeidssøker
+                                personen mottar tjenester fra Nav som krever at du er registrert som arbeidssøker
                             </ListItem>
                             <ListItem>personen ønsker å stå registrert som arbeidssøker</ListItem>
                             <ListItem>personen ikke er registrert ved en feiltagelse</ListItem>
