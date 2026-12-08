@@ -41,10 +41,11 @@ function lagProxyKall({ baseUrl, scope }: { baseUrl: string; scope: string }) {
         const { slug } = await params;
         const slugPath = slug.join('/');
         const queryString = request.nextUrl.searchParams.toString();
+        const logUrl = `${baseUrl}/${slugPath}`;
         const targetUrl = `${baseUrl}/${slugPath}${queryString ? `?${queryString}` : ''}`;
 
         // 4. send av gårde
-        logger.info(`Proxying ${request.method} to ${targetUrl}`);
+        logger.info(`Proxying ${request.method} to ${logUrl}`);
 
         try {
             const response = await fetch(targetUrl, {
@@ -55,14 +56,14 @@ function lagProxyKall({ baseUrl, scope }: { baseUrl: string; scope: string }) {
             });
 
             if (!response.ok) {
-                logger.warn(`Proxy failed: ${response.status} - ${targetUrl}`);
+                logger.warn(`Proxy failed: ${response.status} - ${logUrl}`);
             }
 
             // Egen håndtering av redirects
             if ([301, 302, 303, 307, 308].includes(response.status)) {
                 const location = response.headers.get('location');
                 if (!location) {
-                    logger.error(`Redirect uten Location fra ${targetUrl}`);
+                    logger.error(`Redirect uten Location fra ${logUrl}`);
                     return NextResponse.json({ message: 'Proxy request feilet', callId }, { status: 502 });
                 }
                 return new NextResponse(null, {
@@ -87,7 +88,7 @@ function lagProxyKall({ baseUrl, scope }: { baseUrl: string; scope: string }) {
             return new NextResponse(null, { status: response.status });
         } catch (error) {
             logger.error({
-                message: `Fetch til ${targetUrl} feilet`,
+                message: `Fetch til ${logUrl} feilet`,
                 error: error instanceof Error ? error.message : String(error),
             });
             return NextResponse.json({ message: 'Proxy request feilet', callId }, { status: 502 });
