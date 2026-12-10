@@ -6,15 +6,23 @@
             "identitetsnummer": "24849098329",
             "fornavn": "SUNN",
             "etternavn": "VESTIBYLE",
+            "arbeidssoekerSiden": "2026-04-30T08:02:54Z",
+            "sistePeriodeStartet": "2026-04-30T08:02:54Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-04-30T08:02:54Z",
-                    "periodeStartet": "2026-04-30T08:02:54Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "4154",
@@ -34,15 +42,23 @@
             "identitetsnummer": "12038512345",
             "fornavn": "KARI",
             "etternavn": "NORDMANN",
+            "arbeidssoekerSiden": "2026-01-15T09:00:00Z",
+            "sistePeriodeStartet": "2026-01-15T09:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-01-15T09:00:00Z",
-                    "periodeStartet": "2026-01-15T09:00:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "0315",
@@ -63,15 +79,23 @@
             "fornavn": "OLE",
             "mellomnavn": "GUNNAR",
             "etternavn": "HANSEN",
+            "arbeidssoekerSiden": "2025-11-20T07:30:00Z",
+            "sistePeriodeStartet": "2025-11-20T07:30:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["DAGPENGER"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2025-11-20T07:30:00Z",
-                    "periodeStartet": "2025-11-20T07:30:00Z",
-                    "bekreftelsePaaVegneAv": ["DAGPENGER"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "1201",
@@ -91,14 +115,22 @@
             "identitetsnummer": "15059934567",
             "fornavn": "ANNE",
             "etternavn": "LARSEN",
+            "arbeidssoekerSiden": "2026-03-01T10:15:00Z",
+            "sistePeriodeStartet": "2026-03-01T10:15:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-03-01T10:15:00Z",
-                    "periodeStartet": "2026-03-01T10:15:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "egenvurdertTil": "ANTATT_GODE_MULIGHETER"
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "0602",
@@ -118,15 +150,23 @@
             "identitetsnummer": "23118845678",
             "fornavn": "ERIK",
             "etternavn": "JOHANSEN",
+            "arbeidssoekerSiden": "2026-02-14T08:00:00Z",
+            "sistePeriodeStartet": "2026-02-14T08:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-02-14T08:00:00Z",
-                    "periodeStartet": "2026-02-14T08:00:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": false
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "5001",
@@ -146,16 +186,24 @@
             "identitetsnummer": "04048956789",
             "fornavn": "INGRID",
             "etternavn": "BERG",
+            "arbeidssoekerSiden": "2025-10-01T06:00:00Z",
+            "sistePeriodeStartet": "2025-10-01T06:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2025-10-01T06:00:00Z",
-                    "periodeStartet": "2025-10-01T06:00:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": false,
                     "egenvurdertTil": "OPPGITT_HINDRINGER"
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "4154",
@@ -175,12 +223,17 @@
             "identitetsnummer": "18067867890",
             "fornavn": "MAGNUS",
             "etternavn": "KRISTIANSEN",
-            "ledighetsperioder": [
-                {
-                    "periodeStartet": "2026-04-01T12:00:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"]
-                }
-            ],
+            "arbeidssoekerSiden": "2026-04-01T12:00:00Z",
+            "sistePeriodeStartet": "2026-04-01T12:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "1103",
@@ -200,15 +253,23 @@
             "identitetsnummer": "29019078901",
             "fornavn": "SILJE",
             "etternavn": "ANDREASSEN",
+            "arbeidssoekerSiden": "2026-01-05T08:30:00Z",
+            "sistePeriodeStartet": "2026-01-05T08:30:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["FRISKMELDT_TIL_ARBEIDSFORMIDLING"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-01-05T08:30:00Z",
-                    "periodeStartet": "2026-01-05T08:30:00Z",
-                    "bekreftelsePaaVegneAv": ["FRISKMELDT_TIL_ARBEIDSFORMIDLING"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "0218",
@@ -229,13 +290,17 @@
             "fornavn": "TOBIAS",
             "mellomnavn": "ANDRÉ",
             "etternavn": "MOEN",
-            "ledighetsperioder": [
-                {
-                    "ledigSiden": "2026-05-01T07:00:00Z",
-                    "periodeStartet": "2026-05-01T07:00:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"]
-                }
-            ],
+            "arbeidssoekerSiden": "2026-05-01T07:00:00Z",
+            "sistePeriodeStartet": "2026-05-01T07:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "0315",
@@ -255,15 +320,23 @@
             "identitetsnummer": "22118100123",
             "fornavn": "HANNE",
             "etternavn": "OLSEN",
+            "arbeidssoekerSiden": "2025-12-10T11:00:00Z",
+            "sistePeriodeStartet": "2025-12-10T11:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2025-12-10T11:00:00Z",
-                    "periodeStartet": "2025-12-10T11:00:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "0602",
@@ -283,15 +356,23 @@
             "identitetsnummer": "03079211234",
             "fornavn": "LARS",
             "etternavn": "PEDERSEN",
+            "arbeidssoekerSiden": "2026-04-05T09:30:00Z",
+            "sistePeriodeStartet": "2026-04-05T09:30:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["DAGPENGER"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-04-05T09:30:00Z",
-                    "periodeStartet": "2026-04-05T09:30:00Z",
-                    "bekreftelsePaaVegneAv": ["DAGPENGER"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "1501",
@@ -311,15 +392,23 @@
             "identitetsnummer": "16038522345",
             "fornavn": "MARTE",
             "etternavn": "HAUGEN",
+            "arbeidssoekerSiden": "2026-03-16T10:00:00Z",
+            "sistePeriodeStartet": "2026-03-16T10:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-03-16T10:00:00Z",
-                    "periodeStartet": "2026-03-16T10:00:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "4154",
@@ -340,16 +429,24 @@
             "fornavn": "BJØRN",
             "mellomnavn": "IVAR",
             "etternavn": "DAHL",
+            "arbeidssoekerSiden": "2025-09-01T07:45:00Z",
+            "sistePeriodeStartet": "2025-09-01T07:45:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2025-09-01T07:45:00Z",
-                    "periodeStartet": "2025-09-01T07:45:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true,
                     "egenvurdertTil": "ANTATT_BEHOV_FOR_VEILEDNING"
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "1201",
@@ -369,15 +466,23 @@
             "identitetsnummer": "27077744567",
             "fornavn": "CAMILLA",
             "etternavn": "SØRENSEN",
+            "arbeidssoekerSiden": "2026-02-01T09:00:00Z",
+            "sistePeriodeStartet": "2026-02-01T09:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-02-01T09:00:00Z",
-                    "periodeStartet": "2026-02-01T09:00:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "0315",
@@ -397,13 +502,17 @@
             "identitetsnummer": "14047755678",
             "fornavn": "HENRIK",
             "etternavn": "NILSEN",
-            "ledighetsperioder": [
-                {
-                    "ledigSiden": "2026-04-14T13:00:00Z",
-                    "periodeStartet": "2026-04-14T13:00:00Z",
-                    "bekreftelsePaaVegneAv": []
-                }
-            ],
+            "arbeidssoekerSiden": "2026-04-14T13:00:00Z",
+            "sistePeriodeStartet": "2026-04-14T13:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": [],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "5001",
@@ -423,16 +532,24 @@
             "identitetsnummer": "02028866789",
             "fornavn": "ASTRID",
             "etternavn": "BAKKE",
+            "arbeidssoekerSiden": "2025-08-15T06:30:00Z",
+            "sistePeriodeStartet": "2025-08-15T06:30:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["DAGPENGER"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2025-08-15T06:30:00Z",
-                    "periodeStartet": "2025-08-15T06:30:00Z",
-                    "bekreftelsePaaVegneAv": ["DAGPENGER"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true,
                     "egenvurdertTil": "ANTATT_BEHOV_FOR_VEILEDNING"
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "1804",
@@ -453,13 +570,17 @@
             "fornavn": "RUNE",
             "mellomnavn": "KRISTOFFER",
             "etternavn": "THORSEN",
-            "ledighetsperioder": [
-                {
-                    "ledigSiden": "2026-05-14T08:00:00Z",
-                    "periodeStartet": "026-05-14T08:00:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"]
-                }
-            ],
+            "arbeidssoekerSiden": "2026-05-14T08:00:00Z",
+            "sistePeriodeStartet": "2026-05-14T08:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "0602",
@@ -479,15 +600,23 @@
             "identitetsnummer": "07038288901",
             "fornavn": "MARIANNE",
             "etternavn": "HOLM",
+            "arbeidssoekerSiden": "2026-03-07T11:15:00Z",
+            "sistePeriodeStartet": "2026-03-07T11:15:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-03-07T11:15:00Z",
-                    "periodeStartet": "2026-03-07T11:15:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "1103",
@@ -507,15 +636,23 @@
             "identitetsnummer": "21057699012",
             "fornavn": "ANDERS",
             "etternavn": "STRAND",
+            "arbeidssoekerSiden": "2025-07-01T07:00:00Z",
+            "sistePeriodeStartet": "2025-07-01T07:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["FRISKMELDT_TIL_ARBEIDSFORMIDLING"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2025-07-01T07:00:00Z",
-                    "periodeStartet": "2025-07-01T07:00:00Z",
-                    "bekreftelsePaaVegneAv": ["FRISKMELDT_TIL_ARBEIDSFORMIDLING"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "0218",
@@ -535,15 +672,23 @@
             "identitetsnummer": "10108910123",
             "fornavn": "LENA",
             "etternavn": "LIE",
+            "arbeidssoekerSiden": "2026-04-10T10:30:00Z",
+            "sistePeriodeStartet": "2026-04-10T10:30:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-04-10T10:30:00Z",
-                    "periodeStartet": "2026-04-10T10:30:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "1501",
@@ -563,13 +708,17 @@
             "identitetsnummer": "25036421234",
             "fornavn": "SIGRID",
             "etternavn": "AUNE",
-            "ledighetsperioder": [
-                {
-                    "ledigSiden": "2026-05-20T09:00:00Z",
-                    "periodeStartet": "2026-05-20T09:00:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"]
-                }
-            ],
+            "arbeidssoekerSiden": "2026-05-20T09:00:00Z",
+            "sistePeriodeStartet": "2026-05-20T09:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "5001",
@@ -590,16 +739,24 @@
             "fornavn": "JØRGEN",
             "mellomnavn": "TOBIAS",
             "etternavn": "VOLD",
+            "arbeidssoekerSiden": "2025-11-13T08:00:00Z",
+            "sistePeriodeStartet": "2025-11-13T08:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2025-11-13T08:00:00Z",
-                    "periodeStartet": "2025-11-13T08:00:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true,
                     "egenvurdertTil": "ANTATT_GODE_MULIGHETER"
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "4154",
@@ -619,15 +776,23 @@
             "identitetsnummer": "06026553456",
             "fornavn": "HEIDI",
             "etternavn": "JAKOBSEN",
+            "arbeidssoekerSiden": "2026-02-06T07:30:00Z",
+            "sistePeriodeStartet": "2026-02-06T07:30:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-02-06T07:30:00Z",
-                    "periodeStartet": "2026-02-06T07:30:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "1201",
@@ -647,15 +812,23 @@
             "identitetsnummer": "20098764567",
             "fornavn": "FRANK",
             "etternavn": "EIDE",
+            "arbeidssoekerSiden": "2025-09-20T10:00:00Z",
+            "sistePeriodeStartet": "2025-09-20T10:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["DAGPENGER"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2025-09-20T10:00:00Z",
-                    "periodeStartet": "2025-09-20T10:00:00Z",
-                    "bekreftelsePaaVegneAv": ["DAGPENGER"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "1103",
@@ -675,15 +848,23 @@
             "identitetsnummer": "17037475678",
             "fornavn": "GRETE",
             "etternavn": "HALVORSEN",
+            "arbeidssoekerSiden": "2026-03-17T09:00:00Z",
+            "sistePeriodeStartet": "2026-03-17T09:00:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-03-17T09:00:00Z",
-                    "periodeStartet": "2026-03-17T09:00:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "0315",
@@ -704,16 +885,24 @@
             "fornavn": "VEGARD",
             "mellomnavn": "ALEKSANDER",
             "etternavn": "NYGAARD",
+            "arbeidssoekerSiden": "2026-04-28T08:45:00Z",
+            "sistePeriodeStartet": "2026-04-28T08:45:00Z",
+            "heltLedigSiden": "2026-11-10",
+            "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
             "ledighetsperioder": [
                 {
-                    "ledigSiden": "2026-04-28T08:45:00Z",
-                    "periodeStartet": "2026-04-28T08:45:00Z",
-                    "bekreftelsePaaVegneAv": ["ARBEIDSSOEKERREGISTERET"],
                     "bekreftelseHarJobbet": false,
                     "bekreftelseVilFortsette": true,
                     "egenvurdertTil": "ANTATT_BEHOV_FOR_VEILEDNING"
                 }
             ],
+            "sisteRelevanteTiltak": {
+                "tittel": "Team Tiltak Avtale",
+                "type": "ARBEIDSTRENING",
+                "status": "PAAGAAENDE",
+                "opphav": "TEAM_TILTAK",
+                "startDato": "2026-11-10"
+            },
             "kontortilknytninger": [
                 {
                     "kontorId": "0602",
