@@ -67,6 +67,16 @@ export type LedighetsperiodeKompakt = {
     bekreftelsePaaVegneAv: Bekreftelsesloesning[];
 };
 
+export type LedighetsperiodeKompaktV2 = {
+    ledigSiden?: string;
+    periodeStartet: string;
+    periodeAvsluttet?: string;
+    egenvurdertTil?: ProfilertTil;
+    bekreftelseHarJobbet?: boolean;
+    bekreftelseVilFortsette?: boolean;
+    bekreftelsePaaVegneAv: Bekreftelsesloesning[];
+};
+
 export type Arbeidssoker = {
     id: number;
     identitetsnummer: string;
@@ -88,6 +98,17 @@ export type ArbeidssokerKompakt = {
     kontortilknytninger: Kontortilknytning[];
 };
 
+export type ArbeidssokerKompaktV2 = {
+    id: number;
+    aktorId: string;
+    identitetsnummer: string;
+    fornavn: string;
+    mellomnavn?: string;
+    etternavn: string;
+    ledighetsperioder: LedighetsperiodeKompaktV2[];
+    kontortilknytninger: Kontortilknytning[];
+};
+
 export type ApiPaging = {
     page: number;
     pageSize: number;
@@ -103,5 +124,10 @@ export type KartleggingApiResponse = {
 
 export type KartleggingApiKompaktResponse = {
     arbeidssoekere: ArbeidssokerKompakt[];
+    paging: ApiPaging;
+};
+
+export type KartleggingApiKompaktResponseV2 = {
+    arbeidssoekere: ArbeidssokerKompaktV2[];
     paging: ApiPaging;
 };
