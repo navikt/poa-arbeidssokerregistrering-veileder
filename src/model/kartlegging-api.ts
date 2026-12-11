@@ -30,12 +30,12 @@ export type Kontortilknytning = {
 };
 
 export type SisteRelevanteTiltak = {
-     tittel: string;
-     type: string;
-     status: string;
-     opphav: string;
-     startDato: string;
-}
+    tittel: string;
+    type: string;
+    status: string;
+    opphav: string;
+    startDato: string;
+};
 
 export type Ledighetsperiode = {
     ledigSiden?: string;
@@ -113,7 +113,7 @@ export type ArbeidssokerKompaktV2 = {
     fornavn?: string;
     mellomnavn?: string;
     etternavn?: string;
-    bekreftelsePaaVegneAv: Bekreftelsesloesning[]
+    bekreftelsePaaVegneAv: Bekreftelsesloesning[];
     ledighetsperioder: LedighetsperiodeKompaktV2[];
     sisteRelevanteTiltak?: SisteRelevanteTiltak;
     kontortilknytninger: Kontortilknytning[];
