@@ -45,7 +45,7 @@ function KartleggingGridPreview({ result }: { result: KartleggingApiKompaktResul
 }
 
 const meta = {
-    title: 'Forside/KartleggingGrid',
+    title: 'Forside/KartleggingGridV2',
     component: KartleggingGridPreview,
     tags: ['autodocs'],
     decorators: [
